@@ -1,6 +1,6 @@
 # pytudes
 
-Programming exercises and experiments, including TypeScript solutions to [Advent of Code](https://adventofcode.com/events) for 2015 through 2025. Each day lives in `aocYYYY/src/dayDD/` with a solver and Bun tests. The 2022 and 2024 directories also contain Rust implementations.
+Programming exercises and experiments, including TypeScript solutions to [Advent of Code](https://adventofcode.com/events) for 2015 through 2026. Each day lives in `aocYYYY/src/dayDD/` with a solver and Bun tests. The 2022 and 2024 directories also contain Rust implementations.
 
 From the repository root, run a day with [Bun](https://bun.sh/).
 
