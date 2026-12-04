@@ -1,0 +1,31 @@
+import { expect, test } from "bun:test";
+import { part1, part2 } from "./index.ts";
+
+const sample = "rgbrgbrgbr\n?rv\no??v???y\n??bg?v??\n??b?????\n???";
+
+test("finds the shortest repeating program for each damaged barcode", () => {
+	expect(sample.split("\n").map((line) => part1(line))).toEqual([
+		3, 2, 5, 4, 1, 1,
+	]);
+	expect(part1(sample)).toBe(16);
+});
+
+test("reconstructs the period across line breaks", () => {
+	const damaged = [
+		"rro??",
+		"?g",
+		"?g???",
+		"??r?????",
+		"??g?",
+		"??",
+		"yy?v?o",
+		"???v",
+		"b?g??",
+		"?y??v?or",
+		"????r?o",
+		"??",
+		"?????",
+		"?r??v?r",
+	];
+	expect(part2(damaged.join("\r\n"))).toBe(16);
+});
